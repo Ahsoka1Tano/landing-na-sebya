@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#070707" rx="12"/>
-  <path fill="#fff" d="M3 16h9l5 21 13-21h10L20 48h-9z"/>
-  <path fill="#e32936" d="M61 16H43l-9 14 3 6h9l-3 5H30l-5 7h21l9-14-3-5h-9l3-6h10z"/>
+  <title>vldmr_stsk</title>
+  <rect width="64" height="64" rx="12" fill="#070707"/>
+  <path fill="#fff" d="M5 18h9l7 21 7-21h9L25 48h-8z"/>
+  <path fill="#e32936" d="M35 42h24v7H35z"/>
 </svg>
