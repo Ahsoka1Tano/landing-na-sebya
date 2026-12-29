@@ -1,5 +1,6 @@
 const menu = document.querySelector('.menu')
 
+menu.hidden = false
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open))
   menu.textContent = open ? 'Закрыть' : 'Меню'
@@ -16,30 +17,22 @@ document.addEventListener('keydown', event => {
   }
 })
 
+menu.closest('header').addEventListener('focusout', event => {
+  if (!event.currentTarget.contains(event.relatedTarget)) setMenu(false)
+})
+
 const ribbon = document.querySelector('.ribbon')
 const track = ribbon.querySelector('.track')
 const pause = ribbon.querySelector('button')
 
-for (const project of document.querySelectorAll('article')) {
-  const title = project.querySelector('h3')
-  const link = document.createElement('a')
-  link.textContent = title.textContent || title.querySelector('img').alt
-  link.href = '#' + project.id
-  link.append(document.querySelector('.contact svg').cloneNode(true))
-  track.append(link)
-}
-
-// Repeat whole groups so the halfway point is always a seamless cut.
-const group = Array.from(track.children)
-for (let i = 1; i < 4; i++) {
-  for (const link of group) {
-    const copy = link.cloneNode(true)
-    copy.className = 'repeat'
-    copy.tabIndex = -1
-    copy.setAttribute('aria-hidden', 'true')
-    track.append(copy)
-  }
-}
+// The source links include each brand, name and destination, even without JS.
+const repeat = track.cloneNode(true)
+repeat.classList.add('repeat')
+repeat.setAttribute('aria-hidden', 'true')
+for (const link of repeat.children) link.tabIndex = -1
+track.after(repeat)
+ribbon.classList.add('running')
+pause.hidden = false
 
 track.addEventListener('focusin', event => {
   if (event.target.matches(':focus-visible')) {
@@ -47,7 +40,10 @@ track.addEventListener('focusin', event => {
   }
 })
 
-ribbon.hidden = false
+new IntersectionObserver(([entry]) => {
+  ribbon.classList.toggle('idle', !entry.isIntersecting)
+}).observe(ribbon)
+
 pause.addEventListener('click', () => {
   const stopped = ribbon.classList.toggle('paused')
   pause.setAttribute('aria-label', stopped ? 'Запустить строку проектов' : 'Приостановить строку проектов')

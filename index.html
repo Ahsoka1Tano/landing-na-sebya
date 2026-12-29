@@ -3,8 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Портфолио · Цифровые продукты</title>
-  <meta name="description" content="Чат-боты, общий бюджет и покупки частями.">
+  <title>Портфолио разработчика — Python и цифровые продукты</title>
+  <meta name="description" content="Командные проекты на Python. Общий бюджет в Telegram, сервис оплаты частями и чат-боты для работы с документами.">
+  <meta name="theme-color" content="#f2f1ed">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Портфолио разработчика — Python и цифровые продукты">
+  <meta property="og:description" content="Командные проекты на Python. Общий бюджет в Telegram, сервис оплаты частями и чат-боты для работы с документами.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script defer src="site.js"></script>
 </head>
@@ -19,24 +25,25 @@
       <header>
         <a class="brand" href="#top">
           <svg class="mark" viewBox="0 0 60 40" aria-hidden="true">
-            <path fill="currentColor" d="M0 1h13l9 23 9-23h13L28 39H16zM47 1h12L43 39H31z"/>
+            <path fill="currentColor" d="M0 1h13l9 23 9-23h13L28 39H16z"/>
+            <path fill="var(--red)" d="M47 1h12L43 39H31z"/>
           </svg>
           Портфолио
         </a>
-        <button class="menu" type="button" aria-controls="sections" aria-expanded="false">Меню</button>
+        <button class="menu" type="button" aria-controls="sections" aria-expanded="false" hidden>Меню</button>
         <nav id="sections" aria-label="Разделы">
-          <a href="#projects">Мои проекты</a>
-          <a href="#story">Моя история</a>
-          <a href="#contacts" class="contact">Связаться со мной<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="#projects">Проекты</a>
+          <a href="#story">Обо мне</a>
+          <a class="contact" href="#contacts">Контакты<svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </nav>
       </header>
       <div class="identity">
-        <h1>Цифровые <em>продукты</em><span>.</span></h1>
-        <p>Командные проекты и исходный код</p>
-        <p>Чат-боты, общий бюджет и покупки частями.</p>
+        <h1><span class="line"><span>Цифровые</span></span> <span class="line"><span>продукты</span></span></h1>
+        <p class="role">Python-разработчик</p>
+        <p class="intro">Создаю сервисы для покупок и общего бюджета, разрабатываю чат-ботов для бизнеса.</p>
       </div>
       <div class="bottom">
-        <a class="scroll" href="#story" aria-label="К моей истории"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="scroll" href="#projects"><svg aria-hidden="true"><use href="#arrow"/></svg>Мои проекты</a>
         <div class="profiles">
           <a href="https://github.com/Ahsoka1Tano">GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a href="https://gitverse.ru/void_un">GitVerse<svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -44,46 +51,88 @@
       </div>
     </section>
 
-    <div class="ribbon" hidden>
-      <div class="track"></div>
-      <button type="button" aria-label="Приостановить строку проектов">
+    <nav class="ribbon" aria-label="Перейти к проекту">
+      <div class="belt">
+        <div class="track">
+          <a href="#aisha" class="aisha"><img alt="" src="assets/brands/aisha.jpg" width="160" height="160">Аиша</a>
+          <a href="#partly" class="partly"><img alt="Partly" src="assets/brands/partly-logo-horizontal.svg" width="2270" height="1015"></a>
+          <a href="#chavoshka" class="chavoshka"><img alt="" src="assets/brands/chavoshka.jpg" width="160" height="160">ЧаВошка</a>
+        </div>
+      </div>
+      <button type="button" aria-label="Приостановить строку проектов" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg>
       </button>
-    </div>
-
-    <section id="story">
-      <div>
-        <h2>Моя история</h2>
-        <p>Я работал над двумя связанными проектами. В Partly можно разделить покупку на несколько платежей, а в чате с Аишей узнать, когда следующий взнос.</p>
-        <p>В проекте «ЧаВошка» я участвовал в создании платформы для чат-ботов.</p>
-      </div>
-    </section>
+    </nav>
 
     <section id="projects">
       <h2>Мои проекты</h2>
-      <article id="chavoshka">
-        <h3>ЧаВошка</h3>
-        <p>Платформа для создания чат-ботов в Telegram и VK. Боты отвечают на вопросы по загруженным документам.</p>
-        <div class="links">
-          <a href="https://max.ru/id667011363902_biz">Канал в MAX<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-      </article>
       <article id="aisha">
-        <h3>Аиша</h3>
-        <p>В чате с Telegram-ботом можно вести общий бюджет, записывать траты и задавать лимиты для группы.</p>
-        <div class="links">
-          <a href="https://gitverse.ru/void_un/AI-Shared-Budget">Код на GitVerse<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a href="https://t.me/AISharedBudgetBot">Открыть бота<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a href="https://github.com/Ahsoka1Tano/Partly/blob/main/docs/AISHA.md">Связь с Partly<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="copy">
+          <h3 class="aisha"><img alt="" src="assets/brands/aisha.jpg" width="160" height="160">Аиша</h3>
+          <p>Общий бюджет прямо в Telegram. Аиша распознаёт расходы в сообщениях, а в Mini App видно, кто сколько потратил и на что.</p>
+          <p>Я работал над всем стеком проекта. Разрабатывал финансовую логику, REST API, базу данных и интерфейс Mini App, занимался деплоем.</p>
+          <p class="stack">Python · aiogram · FastAPI · SQLite</p>
+          <div class="links">
+            <a href="https://t.me/AISharedBudgetBot">Открыть бота<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://gitverse.ru/void_un/AI-Shared-Budget">Код на GitVerse<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/Ahsoka1Tano/Partly/blob/main/docs/AISHA.md">Связь с Partly<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="example">
+          <p>Сообщение для бота</p>
+          <strong>Аиша 100 продукты</strong>
+          <p>Так можно записать покупку на 100 рублей в общий бюджет чата.</p>
         </div>
       </article>
+
       <article id="partly">
-        <h3>Partly</h3>
-        <p>Учебный прототип сервиса оплаты частями. Показывает, как меняется график платежей с учётом доходов и расходов.</p>
-        <div class="links">
-          <a href="https://github.com/Ahsoka1Tano/Partly">Код на GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="copy">
+          <h3 class="partly"><img alt="Partly" src="assets/brands/partly-logo-horizontal.svg" width="2270" height="1015"></h3>
+          <p>Мы с командой «6 Колец» сделали прототип сервиса оплаты частями на хакатоне Сбера. Покупатель видит сумму и даты всех взносов ещё до заказа.</p>
+          <p>Я прорабатывал логику продукта, координировал демонстрацию и выступал на защите.</p>
+          <p class="stack">React · TypeScript · FastAPI · SQLite</p>
+          <div class="links">
+            <a href="https://partly.mooo.com">Открыть Partly<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/Ahsoka1Tano/Partly">Код на GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <a class="example" href="https://partly.mooo.com/#product/1">
+          <img alt="" src="assets/brands/partly-mark.svg" width="864" height="996">
+          <span>Наушники за 8 490 ₽</span>
+          <strong>4 × 2 122,50 ₽</strong>
+          <span>Посмотреть график платежей <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </article>
+
+      <article id="chavoshka">
+        <div class="copy">
+          <h3 class="chavoshka"><img alt="" src="assets/brands/chavoshka.jpg" width="160" height="160">ЧаВошка</h3>
+          <p>Платформа для создания чат-ботов, которые ищут ответы в документах компании. Сотрудник или клиент задаёт вопрос в привычном мессенджере.</p>
+          <p>Я продумывал архитектуру ИИ-ботов и то, как с ними будут общаться клиенты. Готовил пользовательские сценарии для пилотных внедрений.</p>
+          <p class="stack">Telegram · VK · MAX</p>
+          <div class="links">
+            <a href="https://max.ru/id667011363902_biz">Канал в MAX<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://max.ru/id667011363902_biz/AZ9WoT8LH1U">Видео с «Иннопрома»<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="scenario">
+          <h4>Как бот помогает отделу кадров</h4>
+          <ol>
+            <li>Сотрудник задаёт вопрос в чате</li>
+            <li>Бот ищет ответ во внутренних документах</li>
+            <li>Сотрудник получает ответ и ссылку на источник</li>
+          </ol>
+          <a href="https://max.ru/id667011363902_biz/AZ--VIlVfUU">Разбор от команды<svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
       </article>
+    </section>
+
+    <section id="story">
+      <div>
+        <h2>Обо мне</h2>
+        <p>Пишу на Python и изучаю искусственный интеллект. На хакатонах работаю над продуктами вместе с командой, от первых сценариев до демонстрации.</p>
+        <p>Два проекта получилось связать. Покупку можно разбить на несколько платежей в Partly, а о следующем взносе напомнит Аиша в Telegram.</p>
+      </div>
     </section>
   </main>
 
