@@ -3,148 +3,172 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Портфолио разработчика — Python и цифровые продукты</title>
-  <meta name="description" content="Командные проекты на Python. Общий бюджет в Telegram, сервис оплаты частями и чат-боты для работы с документами.">
-  <meta name="theme-color" content="#f2f1ed">
-  <meta property="og:type" content="website">
+  <title>Владимир Стецкий — Fullstack-разработчик, Екатеринбург</title>
+  <meta name="description" content="Портфолио Владимира Стецкого. Разрабатываю веб-сервисы и Telegram-ботов, изучаю искусственный интеллект в УрФУ. Проекты, мой вклад и контакты.">
+  <meta name="theme-color" content="#070707">
+  <meta property="og:type" content="profile">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Портфолио разработчика — Python и цифровые продукты">
-  <meta property="og:description" content="Командные проекты на Python. Общий бюджет в Telegram, сервис оплаты частями и чат-боты для работы с документами.">
+  <meta property="og:title" content="Владимир Стецкий — Fullstack-разработчик">
+  <meta property="og:description" content="От корпоративных ИИ-ассистентов до прогноза энергопотребления. Четыре проекта и моя роль в каждом из них.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/Ahsoka1Tano/landing-na-sebya/feature/void-portfolio/assets/media/share.jpg">
+  <meta property="og:image:alt" content="Владимир Стецкий, разработчик из Екатеринбурга">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/media/studio.webp" as="image">
   <link rel="stylesheet" href="style.css">
   <script defer src="site.js"></script>
 </head>
-<body id="top">
-  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="arrow" viewBox="0 0 24 24">
-      <path d="M3 12h17M12 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.8"/>
-    </symbol>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M12 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <clipPath id="silhouette" clipPathUnits="objectBoundingBox">
+      <path transform="scale(.00169491525 .0011627907)" d="M211 168Q203 123 205 105C206 81 238 51 272 49C317 44 341 79 347 108L354 140C365 122 373 171 367 188Q364 195 353 193L350 219Q344 234 344 247L342 277L355 287L383 312Q420 324 468 335Q478 339 484 352L501 382L525 414L526 433L537 439L538 446Q565 472 590 516V610L558 629L505 641L496 659L508 688L499 680L537 860H188L198 686L197 654L208 614Q160 542 151 505Q130 460 124 403Q121 357 172 337L197 325L214 310L229 280L244 278Q245 246 230 214C205 225 187 149 211 168Z"/>
+    </clipPath>
   </svg>
+  <a class="skip" href="#projects">Перейти к проектам</a>
   <main>
-    <section class="cover" aria-label="Презентация">
-      <header>
-        <a class="brand" href="#top">
-          <svg class="mark" viewBox="0 0 60 40" aria-hidden="true">
-            <path fill="currentColor" d="M0 1h13l9 23 9-23h13L28 39H16z"/>
-            <path fill="var(--red)" d="M47 1h12L43 39H31z"/>
+    <section class="hero" id="top" aria-label="Знакомство">
+      <header class="frame">
+        <a class="brand" href="#top" aria-label="Владимир Стецкий, в начало">
+          <svg viewBox="0 0 61 34" aria-hidden="true">
+            <path fill="currentColor" d="M0 1h9l5 21 13-21h10L17 33H8z"/>
+            <path fill="var(--red)" d="M60 1H40l-9 14 3 6h10l-3 5H27l-5 7h22l9-14-3-5H40l4-6h11z"/>
           </svg>
-          Портфолио
         </a>
-        <button class="menu" type="button" aria-controls="sections" aria-expanded="false" hidden>Меню</button>
+        <button class="menu" aria-label="Меню" aria-controls="sections" aria-expanded="false" hidden><span></span><span></span></button>
         <nav id="sections" aria-label="Разделы">
-          <a href="#projects">Проекты</a>
+          <a href="#top" aria-current="location">Главная</a>
           <a href="#story">Обо мне</a>
-          <a class="contact" href="#contacts">Контакты<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="#projects">Проекты</a>
+          <a href="#contacts">Контакты</a>
         </nav>
+        <a class="outline" href="https://t.me/void_un">Связаться<svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </header>
-      <div class="identity">
-        <h1><span class="line"><span>Цифровые</span></span> <span class="line"><span>продукты</span></span></h1>
-        <p class="role">Python-разработчик</p>
-        <p class="intro">Создаю сервисы для покупок и общего бюджета, разрабатываю чат-ботов для бизнеса.</p>
+      <div class="scene">
+        <div class="aura"></div>
+        <canvas aria-hidden="true"></canvas>
+        <div class="portrait">
+          <img src="assets/media/studio.webp" alt="Владимир Стецкий" width="590" height="860" fetchpriority="high">
+        </div>
       </div>
-      <div class="bottom">
-        <a class="scroll" href="#projects"><svg aria-hidden="true"><use href="#arrow"/></svg>Мои проекты</a>
-        <div class="profiles">
+      <div class="intro frame">
+        <p class="role">Fullstack-разработчик</p>
+        <h1><span><b>Владимир</b></span> <span><b>Стецкий<span class="period">.</span></b></span></h1>
+        <p class="lead">Создаю цифровые продукты, участвую в&nbsp;хакатонах и исследую природу искусственного интеллекта.</p>
+        <a class="primary" href="#projects">Смотреть проекты<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="base frame">
+        <span class="location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Екатеринбург, Россия</span>
+        <a class="down" href="#story" aria-label="Перейти к разделу обо мне"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="links"><a href="https://github.com/Ahsoka1Tano">GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://gitverse.ru/void_un">GitVerse<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="story frame" id="story">
+      <div class="event reveal"><img loading="lazy" src="assets/media/event.webp" alt="Владимир на очном мероприятии" width="640" height="640"></div>
+      <div class="bio reveal">
+        <h2>Обо мне</h2>
+        <p>Мне 18 лет. Живу в Екатеринбурге, пишу на Python и учусь в УрФУ на треке ТОП-ИИ.</p>
+        <p>На хакатонах я работаю с командой над продуктом от первых сценариев до защиты. Мне интересно, как математические модели и алгоритмы помогают решать повседневные задачи.</p>
+        <p>Хочу понять, как возникает интеллект. Моя долгосрочная цель — создать искусственный разум.</p>
+        <dl>
+          <div><dt>Направление</dt><dd>09.03.01 Информатика и вычислительная техника</dd></div>
+          <div><dt>Профиль</dt><dd>Алгоритмы искусственного интеллекта</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="projects frame" id="projects">
+      <h2 class="reveal">Проекты</h2>
+      <div class="cases">
+        <article class="reveal" id="chavoshka">
+          <a href="assets/media/support.jpg" class="preview support" aria-label="Увеличить переписку с ботом ЧаВошки">
+            <img class="wordmark" src="assets/brands/chavoshka.jpg" width="160" height="160" alt="" loading="lazy">
+            <span class="phone"><img src="assets/media/support.jpg" width="768" height="768" alt="Бот ЧаВошки отвечает на вопрос о регистрации" loading="lazy"></span>
+            <svg aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <h3>ЧаВошка</h3>
+          <p>На этой SaaS-платформе компании создают ИИ-ассистентов и чат-ботов. Бот отвечает на вопросы сотрудников и клиентов по документам компании.</p>
+          <p>Я прорабатывал архитектуру ботов, разбирал задачи клиентов и готовил сценарии для пилотных внедрений.</p>
+          <div class="links">
+            <a href="https://max.ru/id667011363902_biz/AZ--VIlVfUU">Пример работы<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://max.ru/id667011363902_biz/AZ9WoT8LH1U">Видео с «Иннопрома»<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://max.ru/id667011363902_biz">Канал в MAX<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="reveal" id="aisha">
+          <a href="assets/media/expenses.png" class="preview budget" aria-label="Увеличить экраны Аиши">
+            <img src="assets/media/expenses.png" width="592" height="1200" loading="lazy" alt="Общие расходы в Mini App">
+            <img src="assets/media/charts.png" width="592" height="1200" loading="lazy" alt="Графики расходов по участникам и дням">
+            <svg aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <h3><img src="assets/brands/aisha.jpg" width="160" height="160" alt="" loading="lazy">Аиша</h3>
+          <p>Бот и Mini App для общего бюджета в Telegram. Участники чата записывают траты сообщениями и видят, кто кому сколько должен.</p>
+          <p>Я разработал расчёт долгов и взаимозачётов, REST API, базу данных и интерфейс Mini App с графиками. Настроил деплой.</p>
+          <div class="links">
+            <a href="https://t.me/AISharedBudgetBot">Открыть бота<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://gitverse.ru/void_un/AI-Shared-Budget">GitVerse<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="reveal" id="partly">
+          <a class="preview desktop" href="assets/media/partly.jpg" aria-label="Увеличить экраны Partly">
+            <img src="assets/media/partly.jpg" alt="График платежей за наушники в Partly" width="1240" height="780" loading="lazy">
+            <svg aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <h3><img src="assets/brands/partly-mark.svg" width="864" height="996" loading="lazy" alt="">Partly</h3>
+          <p>На хакатоне Сбера мы с командой «6 Колец» создали сервис оплаты частями (BNPL). Он оценивает финансовый риск и объясняет, как рассчитан лимит покупки.</p>
+          <p>Я прорабатывал логику продукта, координировал демонстрацию и выступал на защите.</p>
+          <div class="links">
+            <a href="https://partly.mooo.com">Открыть Partly<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/Ahsoka1Tano/Partly">GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/Ahsoka1Tano/Partly/blob/main/docs/AISHA.md">Связь с Аишей<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="assets/media/catalog.jpg" class="extra" data-caption="Каталог Partly">Каталог<svg aria-hidden="true"><use href="#expand"/></svg></a>
+          </div>
+        </article>
+        <article class="reveal" id="post">
+          <a class="preview desktop" href="assets/media/forecast.png" aria-label="Увеличить экраны ЭнергоПочты">
+            <img src="assets/media/forecast.png" width="1920" height="1080" alt="Прогноз расхода электроэнергии по отделению на демоданных" loading="lazy">
+            <svg aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <h3><span class="post-mark"><img src="assets/media/forecast.png" width="1920" height="1080" alt="" loading="lazy"></span>ЭнергоПочта</h3>
+          <p>На хакатоне ПочтаТеха мы создали платформу для почтовых отделений. По показаниям счётчиков она прогнозирует расход электричества, тепла, воды и газа. Тепловая карта помогает заметить перерасход.</p>
+          <p>Я дорабатывал веб-платформу, тестировал прогнозы, улучшал интерфейс и готовил презентацию проекта.</p>
+          <div class="links">
+            <a href="assets/media/forecast.png" class="extra" data-caption="Прогноз расхода электроэнергии по отделению на демоданных">Прогноз<svg aria-hidden="true"><use href="#expand"/></svg></a>
+            <a href="assets/media/heatmap.png" class="extra" data-caption="Тепловая карта потребления по отделениям на демоданных">Тепловая карта<svg aria-hidden="true"><use href="#expand"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <blockquote class="frame reveal">«Если мы раньше мыслили как потребитель, то сейчас мы должны мыслить как <em>создатель</em>».</blockquote>
+  </main>
+  <footer id="contacts">
+    <div class="frame">
+      <h2 class="reveal">Обсудим проект?</h2>
+      <a class="primary" href="https://t.me/void_un"><img src="assets/brands/telegram.svg" width="24" height="24" alt="">Связаться со мной</a>
+      <div class="foot">
+        <span>© Владимир Стецкий</span>
+        <div class="links">
           <a href="https://github.com/Ahsoka1Tano">GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a href="https://gitverse.ru/void_un">GitVerse<svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
+        <a href="#top" class="up" aria-label="В начало"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
-    </section>
-
-    <nav class="ribbon" aria-label="Перейти к проекту">
-      <div class="belt">
-        <div class="track">
-          <a href="#aisha" class="aisha"><img alt="" src="assets/brands/aisha.jpg" width="160" height="160">Аиша</a>
-          <a href="#partly" class="partly"><img alt="Partly" src="assets/brands/partly-logo-horizontal.svg" width="2270" height="1015"></a>
-          <a href="#chavoshka" class="chavoshka"><img alt="" src="assets/brands/chavoshka.jpg" width="160" height="160">ЧаВошка</a>
-        </div>
-      </div>
-      <button type="button" aria-label="Приостановить строку проектов" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg>
-      </button>
-    </nav>
-
-    <section id="projects">
-      <h2>Мои проекты</h2>
-      <article id="aisha">
-        <div class="copy">
-          <h3 class="aisha"><img alt="" src="assets/brands/aisha.jpg" width="160" height="160">Аиша</h3>
-          <p>Общий бюджет прямо в Telegram. Аиша распознаёт расходы в сообщениях, а в Mini App видно, кто сколько потратил и на что.</p>
-          <p>Я работал над всем стеком проекта. Разрабатывал финансовую логику, REST API, базу данных и интерфейс Mini App, занимался деплоем.</p>
-          <p class="stack">Python · aiogram · FastAPI · SQLite</p>
-          <div class="links">
-            <a href="https://t.me/AISharedBudgetBot">Открыть бота<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a href="https://gitverse.ru/void_un/AI-Shared-Budget">Код на GitVerse<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a href="https://github.com/Ahsoka1Tano/Partly/blob/main/docs/AISHA.md">Связь с Partly<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          </div>
-        </div>
-        <div class="example">
-          <p>Сообщение для бота</p>
-          <strong>Аиша 100 продукты</strong>
-          <p>Так можно записать покупку на 100 рублей в общий бюджет чата.</p>
-        </div>
-      </article>
-
-      <article id="partly">
-        <div class="copy">
-          <h3 class="partly"><img alt="Partly" src="assets/brands/partly-logo-horizontal.svg" width="2270" height="1015"></h3>
-          <p>Мы с командой «6 Колец» сделали прототип сервиса оплаты частями на хакатоне Сбера. Покупатель видит сумму и даты всех взносов ещё до заказа.</p>
-          <p>Я прорабатывал логику продукта, координировал демонстрацию и выступал на защите.</p>
-          <p class="stack">React · TypeScript · FastAPI · SQLite</p>
-          <div class="links">
-            <a href="https://partly.mooo.com">Открыть Partly<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a href="https://github.com/Ahsoka1Tano/Partly">Код на GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          </div>
-        </div>
-        <a class="example" href="https://partly.mooo.com/#product/1">
-          <img alt="" src="assets/brands/partly-mark.svg" width="864" height="996">
-          <span>Наушники за 8 490 ₽</span>
-          <strong>4 × 2 122,50 ₽</strong>
-          <span>Посмотреть график платежей <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </a>
-      </article>
-
-      <article id="chavoshka">
-        <div class="copy">
-          <h3 class="chavoshka"><img alt="" src="assets/brands/chavoshka.jpg" width="160" height="160">ЧаВошка</h3>
-          <p>Платформа для создания чат-ботов, которые ищут ответы в документах компании. Сотрудник или клиент задаёт вопрос в привычном мессенджере.</p>
-          <p>Я продумывал архитектуру ИИ-ботов и то, как с ними будут общаться клиенты. Готовил пользовательские сценарии для пилотных внедрений.</p>
-          <p class="stack">Telegram · VK · MAX</p>
-          <div class="links">
-            <a href="https://max.ru/id667011363902_biz">Канал в MAX<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a href="https://max.ru/id667011363902_biz/AZ9WoT8LH1U">Видео с «Иннопрома»<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          </div>
-        </div>
-        <div class="scenario">
-          <h4>Как бот помогает отделу кадров</h4>
-          <ol>
-            <li>Сотрудник задаёт вопрос в чате</li>
-            <li>Бот ищет ответ во внутренних документах</li>
-            <li>Сотрудник получает ответ и ссылку на источник</li>
-          </ol>
-          <a href="https://max.ru/id667011363902_biz/AZ--VIlVfUU">Разбор от команды<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-      </article>
-    </section>
-
-    <section id="story">
-      <div>
-        <h2>Обо мне</h2>
-        <p>Пишу на Python и изучаю искусственный интеллект. На хакатонах работаю над продуктами вместе с командой, от первых сценариев до демонстрации.</p>
-        <p>Два проекта получилось связать. Покупку можно разбить на несколько платежей в Partly, а о следующем взносе напомнит Аиша в Telegram.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer id="contacts">
-    <h2>Контакты</h2>
-    <div class="bottom">
-      <div class="profiles">
-        <a href="https://github.com/Ahsoka1Tano">GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-        <a href="https://gitverse.ru/void_un">GitVerse<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-      <a class="back" href="#top" aria-label="В начало"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </footer>
+  <dialog aria-label="Просмотр проекта">
+    <form method="dialog"><button aria-label="Закрыть" autofocus><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19" stroke="currentColor" stroke-width="1.7"/></svg></button></form>
+    <figure>
+      <a class="original" aria-label="Открыть изображение в исходном размере" target="_blank" rel="noopener"></a>
+      <figcaption></figcaption>
+    </figure>
+    <div class="controls">
+      <button aria-label="Предыдущий экран"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span aria-live="polite"></span>
+      <button aria-label="Следующий экран"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
 </body>
 </html>
